@@ -25,5 +25,8 @@ SQL-exercise
 
 ```
 
+## More Exercises
+If you have finished the exercises here and would like more practice, DataDriven provides free SQL practice problems which can be run directly in the browser [https://datadriven.io/sql-practice-problems].
+
 ## License
 Please note this repostory is under the Creative Commons Attribution-ShareAlike License[https://creativecommons.org/licenses/by-sa/3.0/].
